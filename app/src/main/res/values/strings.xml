@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lithos</string>
+    <string name="welcome_lithos">LITHOS</string>
+    <string name="app_tagline">Premium Mineral Wallpapers</string>
+    <string name="browse_wallpapers">Browse Wallpapers</string>
+</resources>
